@@ -1,0 +1,14 @@
+{
+  "name": "persist-session",
+  "displayName": "Persist Session",
+  "description": "End-of-session memory writer — converts a Claude Code conversation into durable, structured memory files the next session auto-loads.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Aashish Sapkota",
+    "url": "https://github.com/Ru0n"
+  },
+  "homepage": "https://github.com/Ru0n/claude-session-skills",
+  "repository": "https://github.com/Ru0n/claude-session-skills",
+  "license": "MIT",
+  "keywords": ["memory", "session", "productivity", "claude-code"]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "session-handoff",
+  "displayName": "Session Handoff",
+  "description": "Chat-only end-of-session summary so a fresh Claude Code session can pick up exactly where you left off.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Aashish Sapkota",
+    "url": "https://github.com/Ru0n"
+  },
+  "homepage": "https://github.com/Ru0n/claude-session-skills",
+  "repository": "https://github.com/Ru0n/claude-session-skills",
+  "license": "MIT",
+  "keywords": ["session", "handoff", "productivity", "claude-code"]
+}

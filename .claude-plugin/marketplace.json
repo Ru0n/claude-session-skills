@@ -1,0 +1,20 @@
+{
+  "name": "claude-session-skills",
+  "owner": {
+    "name": "Aashish Sapkota",
+    "url": "https://github.com/Ru0n"
+  },
+  "description": "Two Claude Code skills for session continuity: a chat-only end-of-session handoff, and a durable memory writer.",
+  "plugins": [
+    {
+      "name": "persist-session",
+      "source": "./plugins/persist-session",
+      "description": "End-of-session memory writer — converts a conversation into durable, structured memory files the next session auto-loads."
+    },
+    {
+      "name": "session-handoff",
+      "source": "./plugins/session-handoff",
+      "description": "Chat-only end-of-session summary so a fresh Claude Code session can pick up exactly where you left off."
+    }
+  ]
+}
